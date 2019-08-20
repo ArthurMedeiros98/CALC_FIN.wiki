@@ -1,0 +1,4 @@
+Software de uma calculadora financeira criado para a disciplina de Matemática Financeira.
+
+O objetivo desse software é de auxiliar alunos na educação financeira, abordando assuntos referentes ao controle
+de finanças como: descontos, juros, empréstimos, taxas, etc.
